@@ -1,1 +1,31 @@
-{"schema":1,"stable":{"draft":false,"prerelease":false,"tag_name":"v0.7.31","assets":[{"name":"ClipShot-Setup-0.7.31.exe","size":87894230,"digest":"sha256:0b9fb7cbe8a1eac0ff5cb458ecd60ade0a67b68a6de0a1f65d4ac1706b15eef0","browser_download_url":"https://github.com/gromit7/ClipShot/releases/download/v0.7.31/ClipShot-Setup-0.7.31.exe"}]},"rollback":null}
+{
+  "schema": 1,
+  "stable": {
+    "draft": false,
+    "prerelease": false,
+    "tag_name": "v0.7.31",
+    "assets": [
+      {
+        "name": "ClipShot-Setup-0.7.31.exe",
+        "size": 87894230,
+        "digest": "sha256:0b9fb7cbe8a1eac0ff5cb458ecd60ade0a67b68a6de0a1f65d4ac1706b15eef0",
+        "browser_download_url": "https://github.com/gromit7/ClipShot/releases/download/v0.7.31/ClipShot-Setup-0.7.31.exe"
+      }
+    ]
+  },
+  "rollback": null,
+  "native": {
+    "windows11Only": true,
+    "draft": false,
+    "prerelease": false,
+    "tag_name": "v0.7.32",
+    "assets": [
+      {
+        "name": "ClipShot-Win11-Setup-0.7.32.exe",
+        "size": 25101087,
+        "digest": "sha256:0c77180684950dead22edc4072956ee9b7df1fee817998f7ece63f279419d67c",
+        "browser_download_url": "https://bot.data-clouds.ru/clipshot/v0.7.32/ClipShot-Win11-Setup-0.7.32.exe"
+      }
+    ]
+  }
+}
