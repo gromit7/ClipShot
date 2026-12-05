@@ -15,16 +15,16 @@
   },
   "rollback": null,
   "native": {
-    "windows11Only": true,
+    "windows11Only": false,
     "draft": false,
     "prerelease": false,
-    "tag_name": "v0.7.32",
+    "tag_name": "v0.7.34",
     "assets": [
       {
-        "name": "ClipShot-Win11-Setup-0.7.32.exe",
-        "size": 25101087,
-        "digest": "sha256:0c77180684950dead22edc4072956ee9b7df1fee817998f7ece63f279419d67c",
-        "browser_download_url": "https://bot.data-clouds.ru/clipshot/v0.7.32/ClipShot-Win11-Setup-0.7.32.exe"
+        "name": "ClipShot-Setup-0.7.34.exe",
+        "size": 25111209,
+        "digest": "sha256:a8e8949818a7301ea59941ae77d2b35fdf46f364f1686b2fc58fe9c26edae434",
+        "browser_download_url": "https://bot.data-clouds.ru/clipshot/v0.7.34/ClipShot-Setup-0.7.34.exe"
       }
     ]
   }
