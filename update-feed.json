@@ -18,13 +18,13 @@
     "windows11Only": false,
     "draft": false,
     "prerelease": false,
-    "tag_name": "v0.7.36",
+    "tag_name": "v0.7.37",
     "assets": [
       {
-        "name": "ClipShot-Setup-0.7.36.exe",
-        "size": 25115049,
-        "digest": "sha256:0300134f28ed47506cb8ffa8988889934a9d0756f3496c6bc92ad63dde5d10f6",
-        "browser_download_url": "https://bot.data-clouds.ru/clipshot/v0.7.36/ClipShot-Setup-0.7.36.exe"
+        "name": "ClipShot-Setup-0.7.37.exe",
+        "size": 25107081,
+        "digest": "sha256:2021566a6141e34741e9f16250724d3616d56747aa615cf12e862ed80a26acd7",
+        "browser_download_url": "https://bot.data-clouds.ru/clipshot/v0.7.37/ClipShot-Setup-0.7.37.exe"
       }
     ]
   }
